@@ -9,4 +9,4 @@ A sample app is [Available here](https://github.com/RumbleInc/Rumble-JS-SDK-Gett
 
 ### Rumble Push - (Coming soon)
 
-### Rumble Monetisation - (Coming soon)
+### Rumble Monetization - (Coming soon)
