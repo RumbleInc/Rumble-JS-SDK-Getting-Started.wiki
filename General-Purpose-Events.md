@@ -1,4 +1,4 @@
-
+## Usage examples of analytics general purpose events
 - [RumbleSDK.Analytics.sendEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendEvent) 
 ```javascript
 RumbleSDK.Analytics.sendEvent(new RumbleSDK.Analytics.Event()
