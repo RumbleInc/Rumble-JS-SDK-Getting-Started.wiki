@@ -16,7 +16,7 @@
 
 Approach for logging advertisement oriented events which are not sent immediately to analytic providers 
 but rather accumulated during an entire session until sent (flushed) by calling sendAggregatedAdEvent() method. 
-This approach is taken for reducing network traffic and battery usage due the intensity of advertisement oriented 
+This approach is taken for reducing network traffic due the intensity of advertisement oriented 
 event invocations. 
  
 - [RumbleSDK.Analytics.addAggregatedAdEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.addAggregatedAdEvent) 
