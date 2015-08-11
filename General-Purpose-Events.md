@@ -7,3 +7,5 @@ RumbleSDK.Analytics.sendEvent(new RumbleSDK.Analytics.Event()
     .attribute(RumbleSDK.Analytics.CONST.ATTR_ARTICLE_TITLE, 'Article'));
 ```
 - [RumbleSDK.Analytics.setOptOut](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.setOptOut) 
+- [RumbleSDK.Analytics.setSessionTimeoutInterval](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.setSessionTimeoutInterval) 
+- [RumbleSDK.Analytics.setDefaultEventAttribute](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.setDefaultEventAttribute) 
