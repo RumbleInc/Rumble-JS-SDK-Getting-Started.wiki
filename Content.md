@@ -36,7 +36,7 @@ Item of type 'video' has no details thus in order to present it just navigate to
 Data Model: [RumbleSDK.Content.Channel](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.Channel.html)
 
 ## 3. Content detailed item ##
-Complex content items need separate loading thus require specific retrieval request. Not all the channel items are available in this layer as their structure is simple therefore covered in the 'Channel items' section (like 'video' item)
+Complex content items need separate loading thus require specific retrieval request. Not all the channel items are available in this layer as their structure is simpler therefore covered in the 'Channel items' section (like 'video' item)
 - [RumbleSDK.Content.getItem](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.html#.getItem) 
 - [RumbleSDK.Content.getArticle](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.html#.getArticle) 
 - [RumbleSDK.Content.getPhotoGallery](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.html#.getPhotoGallery) 
