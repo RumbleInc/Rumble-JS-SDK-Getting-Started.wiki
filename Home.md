@@ -5,7 +5,7 @@ A sample app is [Available here](https://github.com/RumbleInc/Rumble-JS-SDK-Gett
 
 ### [Rumble Analytics](Analytics)
 
-### Rumble Content - (Coming soon)
+### [Rumble Content](Content)
 
 ### Rumble Push - (Coming soon)
 
