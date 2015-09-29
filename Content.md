@@ -1,27 +1,26 @@
-Rumble Content SDK module helps to load all content (channels list, channel items list and articles) 
-from Rumble Cloud.
+Rumble Content SDK provides access to publishing content (e.g. channel list, channel content items like articles etc') located in Rumble Cloud.
  
 In general, content has 3 layers of hierarchy:
-1. Channels list
-2. Channel items
-3. Content item: article/photo gallery/video
+* Channels list
+* Channel items
+* Content item: article/photo gallery/video
 
-Each layer has corresponding functions to retrieve the content.
-
-So, you need to use next groups of functions in order to get the content.
+Each layer has corresponding methods for retrieving its content:
  
 ## 1. Channels list ##
 
 - [RumbleSDK.Content.getChannels](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.html#.getChannels)
 
-List can be in two different formats: flatten or nested.
+List can be formatted in 2 ways: flatten or nested.
 
-Data scheme: [RumbleSDK.Content.Channels](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.Channels.html) 
+Model structure can be found here: [RumbleSDK.Content.Channels](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.Channels.html) 
  
-Sections are just a groups of channels. Channels can be: just feed, video gallery, photo 
-gallery or just web link. 
+Sections are groups of channels. 
 
-Channel with type 'webLink' has no items. It's just a link to open inside your application. 
+Channels can be of different types: feed, video gallery, photo 
+gallery or a web link. 
+
+`Note:` Channel with type 'webLink' has no items. (To use it just navigate to its URL)
 
 ## 2. Channel items ##
 
