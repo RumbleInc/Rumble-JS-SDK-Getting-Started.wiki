@@ -3,7 +3,7 @@
 * News sample app [Available here](http://cdn.rumble.me/js-client/index.html) to demonstrate a real-life content website usage of Rumble SDK
 
 
-**[Getting Started](Getting Started)**
+###[Getting Started](Getting Started)
 
 ### [Rumble Analytics](Analytics)
 
