@@ -31,7 +31,7 @@ Breaking news is a special channel using the same model.
 
 Items can be of the types: article, photo gallery, video.
 
-Item of type 'video' has no details thus in order to present it just navigate to the webLinkURL property of that item.
+Item of type 'video' has no details thus in order to present it just navigate to the videoLinks property of that item.
 
 Data Model: [RumbleSDK.Content.Channel](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.Channel.html)
 
