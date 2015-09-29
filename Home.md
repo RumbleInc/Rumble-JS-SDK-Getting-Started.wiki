@@ -2,7 +2,7 @@ A sample app is [Available here](https://github.com/RumbleInc/Rumble-JS-SDK-Gett
 
 [Live examples](http://rumbleinc.github.io/Rumble-JS-SDK-Getting-Started/)
 
-**[Getting Started](Analytics, Getting Started)**
+**[Getting Started](Getting Started)**
 
 ### [Rumble Analytics](Analytics)
 
