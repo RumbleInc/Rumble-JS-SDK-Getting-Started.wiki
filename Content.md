@@ -36,13 +36,13 @@ Item of type 'video' has no details thus in order to present it just navigate to
 Data Model: [RumbleSDK.Content.Channel](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.Channel.html)
 
 ## 3. Content detailed item ##
-Complex content items need separate loading thus require specific retrieval request. Not all the channel items are available in this layer as their structure is simple and covered in the 'Channel items' section (like 'video' item)
+Complex content items need separate loading thus require specific retrieval request. Not all the channel items are available in this layer as their structure is simple therefore covered in the 'Channel items' section (like 'video' item)
 - [RumbleSDK.Content.getItem](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.html#.getItem) 
 - [RumbleSDK.Content.getArticle](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.html#.getArticle) 
 - [RumbleSDK.Content.getPhotoGallery](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.html#.getPhotoGallery) 
 
 Function [getItem](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.html#.getItem) is just a generic 
-and preferred way to retrieve a content item when its type is unknown.
+and preferred way to retrieve a content item by ID in cases where its type is unknown.
 
 Data Model: 
 - Article: [RumbleSDK.Content.Article](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Content.Article.html),
