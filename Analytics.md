@@ -7,7 +7,7 @@ Events sent to Rumble Backend are processed, aggregated then enriched using othe
 ###Analytics SDK can be integrated in 2 different modes:
 * <u>Active Integration **(Recommended)**</u><br/>
 With this type of integration, publisher can harness the entire strength of Rumble Analytic Reporting and Optimization. In this mode of work, publisher's website invoke Rumble APIs in pre-defined engagement points (See [Content BI Events](Content BI Events)) <br/>
-[Get started with Active Analytics Integration](Getting%20Started#synchronous-loading)
+[Get started with Active Analytics Integration](Getting-Started---Passive-Analytics)
 * <u>Passive Integration</u><br/>
 Passive SDK requires much less integration effort (from the publisher IT point of view) thus provides a basic set of analytic indicators of the publisher's website.<br/>
 [Get started with Passive Analytics Integration](Getting%20Started#async-loading---for-passive-analytics-only)
