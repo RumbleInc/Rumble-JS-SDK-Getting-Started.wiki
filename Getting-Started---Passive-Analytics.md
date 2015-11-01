@@ -2,6 +2,24 @@
 In order to improve performance in passive analytics mode, use the Async loading approach.<br/>
 (Read more about passive analytics mode here [Analytics Home](Analytics))
 
+1. Download
+-----------
+
+Choose one of the following methods for integrating Rumble SDK:
+
+#### Standalone ####
+
+Download SDK script file and put it in your assets directory on your web-server.
+
+#### CDN ####
+
+Use one of the following url's:
+
+- http: [http://cdn.rumble.me/sdk/latest/rumble-sdk.min.js](http://cdn.rumble.me/sdk/latest/rumble-sdk.min.js)
+- https: [https://rumblewebapp.blob.core.windows.net/sdk/latest/rumble-sdk.min.js](https://rumblewebapp.blob.core.windows.net/sdk/latest/rumble-sdk.min.js)
+
+2. Include
+----------
 Paste the following code before the closing `</body>` tag.
 
     <script type="text/javascript">
@@ -16,3 +34,9 @@ Paste the following code before the closing `</body>` tag.
     </script>
 
 <u>Note:</u> replace **rumble-app-id** with valid account id.  To get one [Contact Rumble for further assistance](mailto:support@rumble.com)
+
+
+3. Initialize and Start Using It!
+---------
+
+Use [RumbleSDK.initialize](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.html#.initialize) to initialize Rumble SDK within your app.
