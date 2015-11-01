@@ -1,5 +1,5 @@
 	
-				###Async loading - For Passive Analytics only
+###Async loading - For Passive Analytics only
 In order to improve performance in passive analytics mode, use the Async loading approach.<br/>
 (Read more about passive analytics mode here [Analytics Home](Analytics))
 
