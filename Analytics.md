@@ -2,7 +2,7 @@
 
 Rumble Analytics SDK provides the means for analyzing digital publishing platforms.
 Analytics SDK present a rich set of API's for logging different aspects of user engagement with publishing applications. <br/>
-Events sent to Rumble Backend are processed, aggregated then enriched with other engines like targeting and NLP (Natural Language Processing) allowing a comprehensive analytical reports and optimization suggestion for increasing user engagement and revenues.
+Events sent to Rumble Backend are processed, aggregated then enriched using other engines like targeting and NLP (Natural Language Processing) allowing a comprehensive analytical reports and optimization suggestion for increasing user engagement and revenues.
 
 ###Analytics SDK can be integrated in 2 different modes:
 * <u>Active Integration **(Recommended)**</u><br/>
