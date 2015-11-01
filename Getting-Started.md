@@ -45,7 +45,8 @@ Paste the following code before the closing `</head>` tag.
     RumbleSDK.initialize({appID: '986a080e-4307-4a1e-8c73-72dbbeb07ede'});
 
 ###Async loading
-Used for **Passive Analytics mode ONLY**, read more about passive mode here [Analytics Home](Analytics)
+Used for **Passive Analytics mode ONLY**, read more about passive mode here [Analytics Home](Analytics)<br/>
+Paste the following code before the closing `</body>` tag.
 
     <script type="text/javascript">
     (function(r, u, m, b, l, e, s, d, k) {
