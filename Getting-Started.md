@@ -19,7 +19,7 @@ Use one of the following url's:
 
 2. Include
 ----------
- [Synchronous loading](/Synchronous loading)
+ [Synchronous loading](Synchronous%20loading)
 ###Synchronous loading
 Rumble JS SDK have no external dependencies. Just include one javascript file to use the SDK. 
 Choose one of the next approaches:
