@@ -58,7 +58,7 @@ Paste the following code before the closing `</body>` tag.
     })(window, document, 'http://cdn.rumble.me/sdk/latest/rumble-sdk.min.js', 'RumbleSDK', 
         '986a080e-4307-4a1e-8c73-72dbbeb07ede', true);
     </script>
-3. Start Using It!
+3. Initialize and Start Using It!
 ---------
 
 Use [RumbleSDK.initialize](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.html#.initialize) to initialize Rumble SDK within your app.
