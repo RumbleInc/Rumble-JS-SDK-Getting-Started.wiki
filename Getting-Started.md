@@ -19,7 +19,7 @@ Use one of the following url's:
 
 2. Include
 ----------
-Choose one of the following options:
+Choose one of the following:
 * [Synchronous loading](Synchronous%20loading)
 * [Async loading](Async%20Loading) - For Passive Analytics only
 
