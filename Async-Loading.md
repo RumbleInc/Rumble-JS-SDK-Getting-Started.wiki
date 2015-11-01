@@ -15,4 +15,4 @@ Paste the following code before the closing `</body>` tag.
         '<rumble-app-id>', true);
     </script>
 
-To get your _**rumble-app-id**_ contact Rumble
+<u>Note:</u> replace **rumble-app-id** with valid account id.  To get one [Contact Rumble for further assistance](mailto:support@rumble.com)
