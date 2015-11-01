@@ -21,21 +21,9 @@ Use one of the following url's:
 ----------
 Choose one of the following options:
 * [Synchronous loading](Synchronous%20loading)
+* [Async loading](Async%20Loading) - For Passive Analytics only
 
-###Async loading - For Passive Analytics only
-Read more about passive analytics mode here [Analytics Home](Analytics)<br/>
-Paste the following code before the closing `</body>` tag.
 
-    <script type="text/javascript">
-    (function(r, u, m, b, l, e, s, d, k) {
-        s = u.createElement('script'); s.onload = s.onreadystatechange = function() {
-        if (!k && (!this.readyState || this.readyState === 'loaded' || this.readyState === 'complete')) {
-        k = 1; r[b].initialize({appID: l, isProduction: e}); }};
-        s.async = 1; s.src = m; d = u.getElementsByTagName('script')[0];
-        d ? d.parentNode.insertBefore(s, d) : (u.getElementsByTagName('head')[0]).appendChild(s);
-    })(window, document, 'http://cdn.rumble.me/sdk/latest/rumble-sdk.min.js', 'RumbleSDK', 
-        '986a080e-4307-4a1e-8c73-72dbbeb07ede', true);
-    </script>
 3. Initialize and Start Using It!
 ---------
 
