@@ -44,7 +44,7 @@ Paste the following code before the closing `</head>` tag.
     var RumbleSDK = require('./rumble-sdk.latest.min');
     RumbleSDK.initialize({appID: '<rumble-app-id>'});
 
-<u>Note:</u> replace **rumble-app-id** with valid account id.  To get one [Contact Rumble for further assistance](mailto:support@rumble.com)
+<u>Note:</u> replace <**rumble-app-id**> with valid account id.  To get one [Contact Rumble for further assistance](mailto:support@rumble.com)
 
 3. Initialize and Start Using It!
 ---------
