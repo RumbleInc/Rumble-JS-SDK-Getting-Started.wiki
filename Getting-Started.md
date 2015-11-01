@@ -19,11 +19,11 @@ Use one of the following url's:
 
 2. Include
 ----------
-
+###Synchronous loading
 Rumble JS SDK have no external dependencies. Just include one javascript file to use the SDK. 
 Choose one of the next approaches:
 
-#### Tag `<script>` in browser ####
+##### Tag `<script>` in browser #####
 
 Paste the following code before the closing `</head>` tag. 
 
@@ -33,17 +33,30 @@ Paste the following code before the closing `</head>` tag.
     </script>
     // use RumbleSDK in global scope
 
-#### AMD (e.g. requirejs, webpack) ####
+##### AMD (e.g. requirejs, webpack) #####
 
     requirejs(['./rumble-sdk.latest.min'], function(RumbleSDK) {
         RumbleSDK.initialize({appID: '986a080e-4307-4a1e-8c73-72dbbeb07ede'});
     });
 
-#### CommonJS (e.g. browserify, webpack, node.js) ####
+##### CommonJS (e.g. browserify, webpack, node.js) #####
 
     var RumbleSDK = require('./rumble-sdk.latest.min');
     RumbleSDK.initialize({appID: '986a080e-4307-4a1e-8c73-72dbbeb07ede'});
 
+###Async loading
+Used for **Passive Analytics mode ONLY**, read more about passive mode here [Analytics Home](Analytics)
+
+    <script type="text/javascript">
+    (function(r, u, m, b, l, e, s, d, k) {
+        s = u.createElement('script'); s.onload = s.onreadystatechange = function() {
+        if (!k && (!this.readyState || this.readyState === 'loaded' || this.readyState === 'complete')) {
+        k = 1; r[b].initialize({appID: l, isProduction: e}); }};
+        s.async = 1; s.src = m; d = u.getElementsByTagName('script')[0];
+        d ? d.parentNode.insertBefore(s, d) : (u.getElementsByTagName('head')[0]).appendChild(s);
+    })(window, document, 'http://cdn.rumble.me/sdk/latest/rumble-sdk.min.js', 'RumbleSDK', 
+        '986a080e-4307-4a1e-8c73-72dbbeb07ede', true);
+    </script>
 3. Start Using It!
 ---------
 
