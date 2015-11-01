@@ -1,5 +1,5 @@
 ###Synchronous loading
-Synchronous loading can be used for integrating all Rumble SDK libraries.<br/>
+
 Rumble JS SDK have no external dependencies. Just include one javascript file to use the SDK. 
 Choose one of the next approaches:
 
