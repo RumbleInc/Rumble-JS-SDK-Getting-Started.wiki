@@ -19,31 +19,8 @@ Use one of the following url's:
 
 2. Include
 ----------
- [Synchronous loading](Synchronous%20loading)
-###Synchronous loading
-Rumble JS SDK have no external dependencies. Just include one javascript file to use the SDK. 
-Choose one of the next approaches:
-
-##### Tag `<script>` in browser #####
-
-Paste the following code before the closing `</head>` tag. 
-
-    <script type="text/javascript" src="//path/to/rumble-sdk.latest.min.js"></script>
-    <script type="text/javascript">
-        RumbleSDK.initialize({appID: '986a080e-4307-4a1e-8c73-72dbbeb07ede'});
-    </script>
-    // use RumbleSDK in global scope
-
-##### AMD (e.g. requirejs, webpack) #####
-
-    requirejs(['./rumble-sdk.latest.min'], function(RumbleSDK) {
-        RumbleSDK.initialize({appID: '986a080e-4307-4a1e-8c73-72dbbeb07ede'});
-    });
-
-##### CommonJS (e.g. browserify, webpack, node.js) #####
-
-    var RumbleSDK = require('./rumble-sdk.latest.min');
-    RumbleSDK.initialize({appID: '986a080e-4307-4a1e-8c73-72dbbeb07ede'});
+Choose one of the following options:
+* [Synchronous loading](Synchronous%20loading)
 
 ###Async loading - For Passive Analytics only
 Read more about passive analytics mode here [Analytics Home](Analytics)<br/>
