@@ -30,10 +30,10 @@ Paste the following code before the closing `</body>` tag.
         s.async = 1; s.src = m; d = u.getElementsByTagName('script')[0];
         d ? d.parentNode.insertBefore(s, d) : (u.getElementsByTagName('head')[0]).appendChild(s);
     })(window, document, 'http://cdn.rumble.me/sdk/latest/rumble-sdk.min.js', 'RumbleSDK', 
-        '<rumble-app-id>', true);
+        '<rumble-api-key>', true);
     </script>
 
-<u>Note:</u> replace <**rumble-app-id**> with valid account id.<br/>To get one [Contact Rumble for further assistance](mailto:support@rumble.com)
+<u>Note:</u> replace <**rumble-api-key**> with valid account id.<br/>To get one [Contact Rumble for further assistance](mailto:support@rumble.com)
 
 
 3. Initialize and Start Using It!
