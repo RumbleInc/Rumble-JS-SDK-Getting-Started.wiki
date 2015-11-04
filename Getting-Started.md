@@ -29,14 +29,14 @@ Paste the following code before the closing `</head>` tag.
 
     <script type="text/javascript" src="//path/to/rumble-sdk.latest.min.js"></script>
     <script type="text/javascript">
-        RumbleSDK.initialize({appID: '<rumble-app-id>'});
+        RumbleSDK.initialize({appID: '<rumble-api-key>'});
     </script>
     // use RumbleSDK in global scope
 
 ##### AMD (e.g. requirejs, webpack) #####
 
     requirejs(['./rumble-sdk.latest.min'], function(RumbleSDK) {
-        RumbleSDK.initialize({appID: '<rumble-app-id>'});
+        RumbleSDK.initialize({appID: '<rumble-api-key>'});
     });
 
 ##### CommonJS (e.g. browserify, webpack, node.js) #####
