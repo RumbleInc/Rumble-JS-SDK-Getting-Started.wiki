@@ -10,6 +10,7 @@
 - [RumbleSDK.Analytics.sendCommentsOpenedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendCommentsOpenedEvent) 
 - [RumbleSDK.Analytics.sendCommentsClosedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendCommentsClosedEvent) 
 - [RumbleSDK.Analytics.sendVideoStartedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendVideoStartedEvent) 
+- [RumbleSDK.Analytics.sendReadingPaneViewEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendReadingPaneViewEvent) 
 - [RumbleSDK.Analytics.sendVideoADStartedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendVideoADStartedEvent) 
 - [RumbleSDK.Analytics.sendSyndicationLinkClickEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendSyndicationLinkClickEvent)
 - [RumbleSDK.Analytics.sendLinkClickedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendLinkClickedEvent) 
