@@ -12,9 +12,6 @@
 - [RumbleSDK.Analytics.sendVideoStartedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendVideoStartedEvent) 
 - [RumbleSDK.Analytics.sendVideoADStartedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendVideoADStartedEvent) 
 - [RumbleSDK.Analytics.sendSyndicationLinkClickEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendSyndicationLinkClickEvent)
-- [RumbleSDK.Analytics.sendChannelChangedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendChannelChangedEvent) 
-- [RumbleSDK.Analytics.sendChannelChosenEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendChannelChosenEvent) 
-- [RumbleSDK.Analytics.sendReadingPaneClosedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendReadingPaneClosedEvent) 
 - [RumbleSDK.Analytics.sendLinkClickedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendLinkClickedEvent) 
 - [RumbleSDK.Analytics.sendFontSizeChangedEvent](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Analytics.html#.sendFontSizeChangedEvent) 
 
