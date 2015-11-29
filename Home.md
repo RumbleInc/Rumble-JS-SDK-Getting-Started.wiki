@@ -13,3 +13,6 @@
 * Rumble Push - (Coming soon)
 
 * Rumble Monetization - (Coming soon)
+
+###Web Widgets
+[Rumble widgets](../../wiki/Widgets)
