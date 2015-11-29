@@ -15,4 +15,5 @@
 * Rumble Monetization - (Coming soon)
 
 ###Web Widgets
-[Rumble widgets](Widgets)
+Rumble Web Widgets let publisher's web sites benefit from analytical and targeting capabilities using a quick and simple web controls integration.
+* [Next Article widget](Next-Article-Widget)
