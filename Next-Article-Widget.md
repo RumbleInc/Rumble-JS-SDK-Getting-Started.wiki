@@ -1,5 +1,3 @@
-Rumble Web Widgets let publisher's web sites benefit from analytical and targeting capabilities using a quick and simple web controls integration.
-
 ### Next Article Widget 
 
 <img style="width: 100px;" src="http://rumbleinc.github.io/Web-Widgets/next_article/widget-structure.png"/>
