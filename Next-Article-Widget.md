@@ -1,5 +1,3 @@
-### Next Article Widget 
-
 <img style="width: 100px;" src="http://rumbleinc.github.io/Web-Widgets/next_article/widget-structure.png"/>
 
 The widget is bar shaped control presenting a suggestion for further articles reading. The offered articles are extracted from the publisher most readable articles (which are measured continuously at runtime) and by that uplifts readers engagement and session duration.
