@@ -16,5 +16,5 @@
 
 ###Web Widgets
 Rumble Web Widgets let publisher's web sites benefit from analytical and targeting capabilities using a quick and simple web controls integration.
-* [Next Article widget](Next-Article-Widget)
+* [Next Article Widget](Next-Article-Widget)
 * Multiple Articles Recommendation Widget - (Coming soon)
