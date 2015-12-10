@@ -9,4 +9,5 @@ The bar can be fully customized according to the website look and feel using css
 The bar is most effective while statically pinned on the top of the article reading pane, however can be located in any other location.
 
 [Get started with "EasyNav" widget](http://rumbleinc.github.io/Web-Widgets/next_article.html)
+
 [Widgets Security Overview](security-overview)
