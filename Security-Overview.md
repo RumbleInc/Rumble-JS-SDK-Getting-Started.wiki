@@ -18,10 +18,12 @@ Read more: https://www.owasp.org/index.php/Category:Exploitation_of_Authenticati
 Read more: https://www.owasp.org/index.php/Cross-site_Scripting_(XSS)  , https://www.owasp.org/index.php/Cross-Site_Request_Forgery_(CSRF) 
 
 **Protection measures:**
-Content presented via the widget is extracted from static files stored on Rumble CDN. 
-These Files are processed by Rumble’s “Content Engine” which reflect public content provided to Rumble by the publisher. Files stored in a secured CDN thus not exposed to external influencers.
+Content presented via the widget is extracted from static files stored on the Rumble CDN. 
+These Files are processed by Rumble’s “Content Engine” which reflect public content provided to Rumble by the publisher. 
+
 Moreover, Since content is stored as static files, content requests need no input params concatenation, which removes the vulnerability of scripting/html injection.
-Note: It is the publisher’s responsibility to remove any malicious scripts from content transferred to Rumble.
+
+**Note**: It is the publisher’s responsibility to remove any malicious scripts from content transferred to Rumble.
 ### JS source tampering - Protected
 > Javascript code sources can be tampered if provided to customers from non-secured hosting servers
 
