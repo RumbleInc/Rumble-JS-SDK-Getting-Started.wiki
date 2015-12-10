@@ -17,4 +17,5 @@
 ###Web Widgets
 Rumble Web Widgets let publisher's web sites benefit from analytical and targeting capabilities using a quick and simple web controls integration.
 * [EasyNav Widget](EasyNav-Widget)
-* Multiple Articles Recommendation Widget - (Coming soon)
+* Multiple Articles/Product Recommendation Widget - (Coming soon)
+* Smart Product Gallery Documentation Widget - (Coming soon)
