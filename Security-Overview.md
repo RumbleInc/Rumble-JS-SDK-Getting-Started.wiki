@@ -1,3 +1,4 @@
+This document reviews the protection measurements implemented by Rumble widgets and protecting against popular web vulnerabilities.
 ### Man in the middle attacks - Protected
 > 
 The man-in-the middle attack intercepts a communication between two systems allowing the attacker to view and interview within the http protocol and also in the data transferred.
