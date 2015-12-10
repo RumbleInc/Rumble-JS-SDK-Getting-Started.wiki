@@ -30,5 +30,7 @@ Moreover, Since content is stored as static files, content requests need no inpu
 **Protection measures:** Widget library (*.js code) located on Rumble secured CDN thus prevents server side tampering.
 
 ### Azure Cloud Services
-Rumble services are hosted on Microsoft Azure Cloud Services which is compliant with the most restrictive security standards
+Rumble services are hosted on Microsoft Azure Cloud Services which is compliant with the most restrictive security standards. 
+
+Read more:
 https://azure.microsoft.com/en-us/support/trust-center/security/
