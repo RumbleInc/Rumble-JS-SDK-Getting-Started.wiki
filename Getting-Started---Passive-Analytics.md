@@ -18,7 +18,7 @@ Use one of the following url's:
 - http: [http://cdn.rumble.me/sdk/latest/rumble-sdk.min.js](http://cdn.rumble.me/sdk/latest/rumble-sdk.min.js)
 - https: [https://rumblewebapp.blob.core.windows.net/sdk/latest/rumble-sdk.min.js](https://rumblewebapp.blob.core.windows.net/sdk/latest/rumble-sdk.min.js)
 
-2. Include
+2. Initialize
 ----------
 Paste the following code before the closing `</body>` tag.
 
@@ -34,9 +34,3 @@ Paste the following code before the closing `</body>` tag.
     </script>
 
 <u>Note:</u> replace <**rumble-api-key**> with valid account id.<br/>To get one [Contact Rumble for further assistance](mailto:support@rumble.com)
-
-
-3. Initialize and Start Using It!
----------
-
-Use [RumbleSDK.initialize](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.html#.initialize) to initialize Rumble SDK within your app.
