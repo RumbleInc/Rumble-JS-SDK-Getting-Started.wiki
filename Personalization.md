@@ -4,4 +4,5 @@ The SDK allows customers to upload usage reports on one hand, while getting usag
 As the information on usage gathers, the recommendations based on users segment classification, together with machine learning algorithms becomes a significant optimization engine.
 
 Read further about the available interfaces of the SDK before getting started:
+
 [Pesonalization Docs](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Personalization.html)
