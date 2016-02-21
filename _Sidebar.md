@@ -9,6 +9,7 @@
 
 **Content**
 * [Content Home](Content)
-**Content**
+
+**Personalization**
 * [Personalization Home](Personalization)
 
