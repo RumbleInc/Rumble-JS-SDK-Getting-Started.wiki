@@ -10,6 +10,8 @@
 
 * [Rumble Content](Content)
 
+* [Rumble Personalization](Personalization)
+
 * Rumble Push - (Coming soon)
 
 * Rumble Monetization - (Coming soon)
