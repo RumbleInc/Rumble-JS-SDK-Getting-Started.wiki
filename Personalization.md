@@ -5,4 +5,4 @@ As the information on usage gathers, the recommendations based on users segment 
 
 Read further about the available interfaces of the SDK before getting started:
 
-[Pesonalization Docs](http://rumbleinc.github.io/Rumble-JS-SDK/RumbleSDK.Personalization.html)
+[Pesonalization Docs](http://rumbleinc.github.io/Rumble-JS-SDK/tutorial-personalization.html)
