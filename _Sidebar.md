@@ -1,6 +1,6 @@
 **[Home](Home)**
 
-* [Getting Started](Getting Started)
+* [Getting Started](Getting-Started)
 
 **Analytics**
 * [Analytics Home](Analytics)
